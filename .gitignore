@@ -1,0 +1,4 @@
+__pycache__/
+*.zip
+*.dta
+.ipynb_checkpoints/
